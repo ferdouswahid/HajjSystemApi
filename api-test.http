@@ -1,0 +1,44 @@
+### Variables
+@baseUrl = http://localhost:5261
+@registrationUrl = {{baseUrl}}/api/v1/registration
+
+### Get All Users
+GET {{registrationUrl}}/all
+
+### Get User By ID
+GET {{registrationUrl}}/1
+
+### Create New User
+POST {{registrationUrl}}
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "John Doe",
+  "email": "john.doe@example.com"
+}
+
+### Create Another User
+POST {{registrationUrl}}
+Content-Type: application/json
+
+{
+  "id": 2,
+  "name": "Jane Smith",
+  "email": "jane.smith@example.com"
+}
+
+### Update User
+PUT {{registrationUrl}}/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "John Doe Updated",
+  "email": "john.updated@example.com"
+}
+
+### Delete User
+DELETE {{registrationUrl}}/1
+
+###
